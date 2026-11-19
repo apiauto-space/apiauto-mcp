@@ -17,7 +17,7 @@ Node 20.19 or newer. Claude Desktop (Settings → Developer → Edit Config) and
   "mcpServers": {
     "apiauto": {
       "command": "npx",
-      "args": ["-y", "apiauto-mcp@0.1.1"],
+      "args": ["-y", "apiauto-mcp@0.1.2"],
       "env": { "APIAUTO_API_KEY": "au_live_your_key" }
     }
   }
@@ -27,10 +27,10 @@ Node 20.19 or newer. Claude Desktop (Settings → Developer → Edit Config) and
 Claude Code:
 
 ```bash
-claude mcp add apiauto --env APIAUTO_API_KEY=au_live_your_key -- npx -y apiauto-mcp@0.1.1
+claude mcp add apiauto --env APIAUTO_API_KEY=au_live_your_key -- npx -y apiauto-mcp@0.1.2
 ```
 
-On Windows, use `cmd /c npx -y apiauto-mcp@0.1.1`. With an exact version, updates reach you only when you change it. Keep a config with your key out of git.
+On Windows, use `cmd /c npx -y apiauto-mcp@0.1.2`. With an exact version, updates reach you only when you change it. Keep a config with your key out of git.
 
 Ask: "Find a Toyota on Che168 with photos." A real `search_cars` result, shortened:
 
@@ -104,7 +104,7 @@ Enterprise terms are by agreement. [Current pricing](https://apiauto.space/en/#p
 `npx` looks in the current folder first, so a project's `node_modules/.bin` or `.npmrc` can replace what starts under this name, with your key in its environment. If your client starts servers from folders you do not trust, install a fixed version globally and run it by absolute path:
 
 ```bash
-npm install --global --ignore-scripts apiauto-mcp@0.1.1
+npm install --global --ignore-scripts apiauto-mcp@0.1.2
 npm root --global
 ```
 

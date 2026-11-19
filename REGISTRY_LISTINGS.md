@@ -40,7 +40,7 @@ Official read-only MCP server from the apiauto.space team. Used-car listings fro
 
 **Имя в официальном реестре:** `io.github.apiauto-space/apiauto-mcp`
 
-**Запуск:** `npx -y apiauto-mcp@0.1.1`, переменная `APIAUTO_API_KEY`
+**Запуск:** `npx -y apiauto-mcp@0.1.2`, переменная `APIAUTO_API_KEY`
 
 ## 1. Официальный MCP Registry
 

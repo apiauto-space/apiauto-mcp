@@ -1,6 +1,6 @@
 {
   "name": "apiauto-mcp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "mcpName": "io.github.apiauto-space/apiauto-mcp",
   "description": "Official read-only MCP server from the apiauto.space team. Used-car listings: Encar (Korea), Che168 (China), Copart and IAAI (USA) through the apiauto.space API. Free demo key, paid plans from $59 a month",
   "keywords": [
