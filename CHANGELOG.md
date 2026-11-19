@@ -4,6 +4,17 @@ All notable changes to this package are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [0.1.2] — 2026-11-19
+
+### Changed
+
+- Compact cars carry the API's new fields: `model_year`, `registration_date`, `power_hp`,
+  `power_kw`, `power_kind` and `power_source`. Their copies in `raw` (`form_year`, Che168's
+  `power_hp` and `first_registration`) left the compact form; `detail=full` still has them.
+- The market notes for Korea are current: the VIN and engine size come from the Encar listing card
+  (a VIN on about 7 cars in 10, the engine size on every combustion car), and power is the maker's
+  rating from the API's reference table.
+
 ## [0.1.1] — 2026-11-03
 
 ### Changed
@@ -25,5 +36,6 @@ All notable changes to this package are documented here. The format follows
 - Timeouts, a response size limit, cancellation, and bounded retries that do not repeat a request
   that may already have been charged.
 
+[0.1.2]: https://www.npmjs.com/package/apiauto-mcp/v/0.1.2
 [0.1.1]: https://www.npmjs.com/package/apiauto-mcp/v/0.1.1
 [0.1.0]: https://www.npmjs.com/package/apiauto-mcp/v/0.1.0
