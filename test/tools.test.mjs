@@ -218,7 +218,10 @@ describe("search_cars", () => {
     assert.equal(item.id, "encar:43071811");
     assert.equal(item.photos, undefined);
     assert.ok(item.photo.startsWith("https://api.apiauto.space/img/"));
-    assert.deepEqual(item.raw, { has_accident: false, sell_type: "normal", form_year: "201507" });
+    assert.deepEqual(item.raw, { has_accident: false, sell_type: "normal" });
+    assert.equal(item.registration_date, "2015-07");
+    assert.equal(item.model_year, 2016);
+    assert.deepEqual([item.engine_cc, item.power_hp, item.power_source], [3342, 294, "reference"]);
     await ctx.close();
   });
 

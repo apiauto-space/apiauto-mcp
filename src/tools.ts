@@ -31,7 +31,8 @@ const CAR_ID = /^(encar|che168|copart|iaai):[A-Za-z0-9_-]{1,64}$/;
 const SESSION_VARIABLE = "APIAUTO_MAX_RECORDS_PER_SESSION";
 
 const MARKET_FACTS =
-  "Market limits. Korea (Encar): no transmission, engine size only on some listings, VIN on about 0.1%, usually 4 photos. " +
+  "Market limits. Korea (Encar): no transmission; engine size and VIN from the Encar listing card (engine size on every combustion car, VIN on about 7 cars in 10); " +
+  "power is the maker's rating from a reference table (power_source=reference), null when ambiguous; usually 4 photos. " +
   "China (Che168): never a VIN; no sold flag, is_active=false only means the listing left the feed. " +
   "USA (Copart and IAAI): Copart and IAAI come together with no filter by auction, see each car's `source`; " +
   "one page can hold lots of just one auction, so to reach the other try another sort, for example first_seen instead of -first_seen, which spends quota again; " +
@@ -224,14 +225,15 @@ interface Envelope {
 
 /** The fields of a compact car that are worth their tokens, by market. */
 const COMPACT_RAW: Record<string, readonly string[]> = {
-  kr: ["has_accident", "sell_type", "form_year"],
-  cn: ["drive", "power_hp", "first_registration", "imported"],
+  kr: ["has_accident", "sell_type"],
+  cn: ["drive", "imported"],
   us: ["bid", "buy_now", "final_bid", "sale_date", "damage_main", "damage_second", "title_doc", "keys_available", "drive"],
 };
 
 const COMPACT_FIELDS = [
-  "id", "market", "source", "title", "brand", "model", "generation", "trim", "year", "mileage_km",
-  "fuel", "transmission", "engine_cc", "body_type", "color", "vin", "price", "price_usd", "location",
+  "id", "market", "source", "title", "brand", "model", "generation", "trim", "year", "model_year",
+  "registration_date", "mileage_km", "fuel", "transmission", "engine_cc", "power_hp", "power_kw", "power_kind",
+  "power_source", "body_type", "color", "vin", "price", "price_usd", "location",
   "photo_count", "listing_url", "is_active", "first_seen_at", "disappeared_at",
 ] as const;
 

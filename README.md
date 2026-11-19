@@ -71,7 +71,7 @@ Nothing pages by itself: pass `next_cursor` as `cursor`. The API's live US searc
 
 | Market | Source | VIN | Missing |
 |---|---|---|---|
-| `kr` | Encar | about 0.1% of cars | transmission; engine size on most cars; usually 4 photos |
+| `kr` | Encar | about 7 in 10 | transmission; usually 4 photos; power is a maker's rating from a table |
 | `cn` | Che168 | never | no sold flag: a car only leaves the feed, which does not prove a sale |
 | `us` | Copart and IAAI together, see `source` | yes | past auctions; body type on some lots; `listing_url`; price is often null, the running bid is in `raw.bid` |
 
